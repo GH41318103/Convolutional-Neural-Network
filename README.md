@@ -35,8 +35,7 @@ Note
     regularization, and more advanced architectures.
 
 ### Demo Video
-
-https://youtu.be/bWhVZkobNac
+https://youtu.be/p67XSKbIsqw
 
 ===========================================================================
 
@@ -75,4 +74,4 @@ https://youtu.be/bWhVZkobNac
 
 ### 範例影片
 
-https://youtu.be/bWhVZkobNac
+https://youtu.be/p67XSKbIsqw
