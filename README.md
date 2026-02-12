@@ -34,8 +34,11 @@ Note
     for production or real-world applications without further enhancements such as data preprocessing,
     regularization, and more advanced architectures.
 
+### Demo Video
 
-============================================================================================
+https://youtu.be/bWhVZkobNac
+
+===========================================================================
 
 # C++17 簡易神經網路訓練範例
 
@@ -69,3 +72,7 @@ Note
 
     本專案僅供教學與示範用途。
     所使用的神經網路為簡化模型（概念上參考 CNN），若要應用於實務場景，仍需加入資料前處理、正則化、更複雜架構等機制以提升效能與泛化能力。
+
+### 範例影片
+
+https://youtu.be/bWhVZkobNac
